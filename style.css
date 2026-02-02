@@ -1,0 +1,78 @@
+body {
+  background: linear-gradient(135deg, #ff6a88, #ff99ac);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 25px;
+  text-align: center;
+  max-width: 360px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+  animation: pop 1.2s ease;
+}
+
+h1 { color: #ff4d6d; }
+h2 { color: #ff6f91; }
+
+.message { font-size: 17px; }
+.love {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #ff4d6d;
+  font-weight: bold;
+}
+
+.hug-btn {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  background: #ff4d6d;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.hug-btn:hover {
+  transform: scale(1.1);
+}
+
+#hugText {
+  margin-top: 15px;
+  color: #ff4d6d;
+  font-weight: bold;
+}
+
+.hearts::before,
+.hearts::after {
+  content: "❤️ 💖 💕 🐁";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  font-size: 24px;
+  animation: floatHearts 10s linear infinite;
+  opacity: 0.7;
+}
+
+.hearts::after {
+  animation-delay: 5s;
+}
+
+@keyframes floatHearts {
+  from { transform: translateY(100%); }
+  to { transform: translateY(-100%); }
+}
+
+@keyframes pop {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
